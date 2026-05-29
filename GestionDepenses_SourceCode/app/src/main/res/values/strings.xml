@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FinTrack</string>
+    <string name="montant">Montant (FCFA)</string>
+    <string name="date">Date</string>
+    <string name="description">Description (optionnelle)</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="annuler">Annuler</string>
+    <string name="confirmer">Confirmer</string>
+    <string name="confirmation_suppression">Voulez-vous vraiment supprimer cet élément ?</string>
+    <string name="plafond">Plafond (FCFA)</string>
+    <string name="depense_sauvegardee">Dépense enregistrée</string>
+    <string name="revenu_sauvegarde">Revenu enregistré</string>
+    <string name="budget_sauvegarde">Budget enregistré</string>
+    <string name="element_supprime">Élément supprimé</string>
+    <string name="erreur_montant">Le montant doit être supérieur à 0</string>
+    <string name="erreur_date_future">La date ne peut pas être dans le futur</string>
+</resources>
